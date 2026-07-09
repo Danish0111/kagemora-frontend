@@ -17,7 +17,9 @@ api.interceptors.response.use(
         isAuthenticated: false,
       });
 
-      window.location.href = "/login";
+      if (typeof window !== "undefined") {
+        window.location.href = "/login";
+      }
     }
 
     return Promise.reject(error);

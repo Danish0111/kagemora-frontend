@@ -2,7 +2,7 @@ import { useAuthStore } from "@/store/authStore";
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:8080/api",
+  baseURL: "https://kagemora-backend.onrender.com/api",
   withCredentials: true,
 });
 

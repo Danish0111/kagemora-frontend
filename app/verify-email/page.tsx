@@ -1,5 +1,7 @@
 "use client";
 
+export const dynamic = "force-dynamic";
+
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Loader2, Mail } from "lucide-react";
@@ -12,7 +14,7 @@ export default function VerifyEmailPage() {
 
     const params = useSearchParams();
 
-    const email = params.get("email");
+    const email = params.get("email") ?? "";
 
     const [resent, setResent] = useState(false);
 

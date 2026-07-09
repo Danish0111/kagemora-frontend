@@ -7,7 +7,9 @@ export default function AppLoadingScreen() {
     <div className="min-h-screen bg-[#07090F] flex flex-col items-center justify-center px-6">
 
       <div className="w-16 h-16 rounded-2xl bg-purple-600/20 border border-purple-500/30 flex items-center justify-center mb-6">
-        <span className="text-white text-2xl font-bold">K</span>
+        <span className="text-white text-2xl font-bold">
+          <img src="/kagemora.png" width={44} height={44} alt="" />
+        </span>
       </div>
 
       <Loader2 className="w-8 h-8 text-purple-500 animate-spin mb-6" />

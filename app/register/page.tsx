@@ -107,8 +107,10 @@ export default function Register() {
 
           {/* mobile logo */}
           <div className="flex items-center gap-2 mb-12 lg:hidden">
-            <div className="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-sm">K</span>
+            <div className="w-8 h-8 bg-purple-600/20 border border-purple-500/30 rounded-lg flex items-center justify-center">
+              <span className="text-white font-bold text-sm">
+                <img src="/kagemora.png" width={44} height={44} alt="" />
+              </span>
             </div>
             <span className="text-white font-bold text-lg tracking-wide">KAGEMORA</span>
           </div>
@@ -182,7 +184,7 @@ export default function Register() {
               }}
             >
               <span className="absolute inset-0 bg-white/0 hover:bg-white/5 transition-colors duration-200" />
-              {loading ? <Loader2 className="size-5 animate-spin"/> : "Create account"}
+              {loading ? <Loader2 className="size-5 animate-spin" /> : "Create account"}
             </button>
           </form>
 

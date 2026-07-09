@@ -99,7 +99,7 @@ export default function Login() {
 
           {/* mobile logo */}
           <div className="flex items-center gap-2 mb-12 lg:hidden">
-            <div className="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center">
+            <div className="w-8 h-8 bg-purple-600/20 border border-purple-500/30 rounded-lg flex items-center justify-center">
               <span className="text-white font-bold text-sm">
                 <img src="/kagemora.png" width={44} height={44} alt="" />
               </span>

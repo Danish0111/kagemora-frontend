@@ -97,7 +97,7 @@ export default function Navbar() {
       <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-[#0B0F1A]/95 backdrop-blur-md border-t border-white/5">
         <div className="flex items-center justify-around h-16 px-4">
           {[
-            { href: "/home", icon: Home, label: "Home" },
+            { href: "/", icon: Home, label: "Home" },
             { href: "/search", icon: Search, label: "Search" },
             { href: "/watchlist", icon: Bookmark, label: "Watchlist" },
             { href: "/profile", icon: User, label: "Profile" },

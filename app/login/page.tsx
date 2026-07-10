@@ -8,6 +8,10 @@ import Link from "next/link";
 import { useAnimeStore } from "@/store/animeStore";
 import { getFeaturedAnime } from "@/lib/anilist";
 
+export const metadata = {
+  title: "Login",
+};
+
 export default function Login() {
   const router = useRouter();
 

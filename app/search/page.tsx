@@ -9,6 +9,13 @@ import { useWatchlistStore } from "@/store/watchlistStore";
 import { Anime, WatchlistEntry, WatchStatus } from "@/types";
 import UpdateWatchlistModal from "@/components/UpdateWatchlistModal";
 import WatchlistModal from "@/components/WatchlistModal";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Search Anime",
+  description:
+    "Search thousands of anime, discover new series and find detailed information on Kagemora.",
+};
 
 const TYPES = ["All", "TV", "Movie", "OVA", "Special"];
 const GENRES = ["Action", "Adventure", "Drama", "Fantasy", "Sci-Fi", "Thriller", "Sports", "Slice of Life", "Historical", "Supernatural"];

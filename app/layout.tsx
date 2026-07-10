@@ -43,7 +43,23 @@ export const metadata: Metadata = {
 
   publisher: "Kagemora",
 
-  metadataBase: new URL("https://kagemora.vercel.app"),
+  metadataBase: new URL("https://kagemora-frontend.vercel.app"),
+
+  openGraph: {
+    title: "Kagemora",
+    description: "Track, Rate & Discover Anime",
+    url: "https://kagemora-frontend.vercel.app",
+    siteName: "Kagemora",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Kagemora",
+      },
+    ],
+    type: "website",
+  },
 };
 
 export default function RootLayout({

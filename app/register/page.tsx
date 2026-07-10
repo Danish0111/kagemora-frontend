@@ -6,6 +6,10 @@ import { useAuthStore } from "@/store/authStore";
 import { Eye, EyeOff, Loader2 } from "lucide-react";
 import Link from "next/link";
 
+export const metadata = {
+  title: "Create Account",
+};
+
 const POSTERS = [
   { src: "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx21-ELSYx3yMPcKM.jpg", title: "Solo Leveling" },
   { src: "https://cdn.myanimelist.net/images/anime/1286/99889.jpg", title: "Demon Slayer" },

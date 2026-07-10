@@ -12,6 +12,13 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import WatchlistModal from "./WatchlistModal";
 import UpdateWatchlistModal from "./UpdateWatchlistModal";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Track, Rate & Discover Anime",
+  description:
+    "Track your anime, rate your favorites, discover trending anime and build your watchlist on Kagemora.",
+};
 
 export default function HomePage() {
 

@@ -14,6 +14,13 @@ import UpdateProfileModal from "@/components/UpdateProfileModal";
 import { useRouter } from "next/navigation";
 import { useAuthStore } from "@/store/authStore";
 import SettingsModal from "@/components/SettingsModal";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "My Profile",
+  description:
+    "View your anime profile, ratings, reviews and watchlist.",
+};
 
 const PROFILE_TABS = ["Recently Watched", "Reviews", "Ratings", "Watchlist"];
 

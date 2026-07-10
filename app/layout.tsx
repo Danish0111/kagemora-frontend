@@ -45,6 +45,10 @@ export const metadata: Metadata = {
 
   metadataBase: new URL("https://kagemora-frontend.vercel.app"),
 
+  verification: {
+    google: "jdIi0XshHZaOgqcE_Ln1Z2KwOrpaL5dFa_L1MuMgrIo",
+  },
+
   openGraph: {
     title: "Kagemora",
     description: "Track, Rate & Discover Anime",

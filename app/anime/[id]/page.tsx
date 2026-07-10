@@ -18,34 +18,6 @@ import { useAuthStore } from "@/store/authStore";
 import UpdateWatchlistModal from "@/components/UpdateWatchlistModal";
 import { useReviewStore } from "@/store/reviewStore";
 import UpdateReviewModal from "@/components/UpdateReviewModal";
-import { Metadata } from "next";
-
-type Props = {
-  params: Promise<{ id: string }>;
-};
-
-export async function generateMetadata(
-  { params }: Props
-): Promise<Metadata> {
-
-  const { id } = await params;
-
-  const res = await fetch(
-    `https://kagemora-backend.onrender.com/api/animes/${id}`
-  );
-
-  const anime = await res.json();
-
-  return {
-    title: anime.data.title,
-    description: anime.data.description?.slice(0, 160),
-    openGraph: {
-      title: anime.data.title,
-      description: anime.data.description?.slice(0, 160),
-      images: [anime.data.coverImage],
-    },
-  };
-}
 
 const TABS = ["Overview", "Episodes", "Characters", "Reviews", "Recommendations"];
 

@@ -7,11 +7,6 @@ import { Loader2, Eye, EyeOff, Star } from "lucide-react";
 import Link from "next/link";
 import { useAnimeStore } from "@/store/animeStore";
 import { getFeaturedAnime } from "@/lib/anilist";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "Login",
-};
 
 export default function Login() {
   const router = useRouter();

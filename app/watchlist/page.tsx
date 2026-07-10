@@ -7,13 +7,6 @@ import Link from "next/link";
 import { useWatchlistStore } from "@/store/watchlistStore";
 import { Watchlist, WatchlistEntry } from "@/types";
 import UpdateWatchlistModal from "@/components/UpdateWatchlistModal";
-import { Metadata } from "next";
-
-export const metadata: Metadata = {
-  title: "My Watchlist",
-  description:
-    "Manage your anime watchlist and keep track of your favorite shows.",
-};
 
 const TABS = [
   "Watching",

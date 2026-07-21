@@ -147,7 +147,7 @@ export default function LandingPage() {
             <Link href="/register" className="px-8 py-4 bg-purple-600 hover:bg-purple-700 rounded-xl font-semibold text-white flex items-center gap-2 transition-all hover:scale-105 shadow-lg shadow-purple-900/40">
               Get Started <ChevronRight size={18} />
             </Link>
-            <Link href="/home" className="px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl font-semibold text-white flex items-center gap-2 transition-all">
+            <Link href="/login" className="px-8 py-4 bg-white/5 hover:bg-white/10 border border-white/10 rounded-xl font-semibold text-white flex items-center gap-2 transition-all">
               <Play size={16} className="fill-white" /> Explore Anime
             </Link>
           </div>

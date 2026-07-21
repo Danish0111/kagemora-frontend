@@ -30,9 +30,11 @@ export default function Register() {
     try {
       const registeredEmail = await signup(username, email, password);
 
-      router.push(
-        `/verify-email?email=${encodeURIComponent(registeredEmail)}`
-      );
+      // router.push(
+      //   `/verify-email?email=${encodeURIComponent(registeredEmail)}`
+      // );
+
+      router.push("/login");
     } catch {
       // already handled by toast
     }
